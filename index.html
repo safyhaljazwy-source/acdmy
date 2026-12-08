@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أكاديمية المهارات الرقمية – Digital Skills Academy</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+  <!-- Arabic Typography (with clean local system fallbacks for offline use) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/learning.css">
+</head>
+<body>
+  <div id="app-root"></div>
+  <div id="modal-root"></div>
+  <div id="assistant-root"></div>
+  <div id="toast-container"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Data Modules (classic scripts for seamless direct file:// opening in Microsoft Edge) -->
+  <script src="js/data/curriculum-word.js"></script>
+  <script src="js/data/curriculum-ppt.js"></script>
+  <script src="js/data/curriculum-excel.js"></script>
+  <script src="js/data/curriculum-access.js"></script>
+  <script src="js/data/curriculum-windows.js"></script>
+  <script src="js/data/quizzes.js"></script>
+  <script src="js/data/lab-tasks.js"></script>
+  <script src="js/data/assistant-kb.js"></script>
+
+  <!-- Core, Firebase & UI Modules -->
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/certificate.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/lab-engine.js"></script>
+  <script src="js/quiz-engine.js"></script>
+  <script src="js/student-ui.js"></script>
+  <script src="js/admin-ui.js"></script>
+  <script src="js/assistant-ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

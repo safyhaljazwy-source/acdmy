@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="sealGold" x1="0" y1="0" x2="120" y2="120">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="url(#sealGold)" stroke="#92400e" stroke-width="3"/>
+  <circle cx="60" cy="60" r="44" fill="#0b1530" stroke="#fde68a" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M60 28L66 44L83 45L70 56L74 73L60 63L46 73L50 56L37 45L54 44L60 28Z" fill="#fbbf24"/>
+  <text x="60" y="90" text-anchor="middle" fill="#fde68a" font-family="Segoe UI" font-size="10" font-weight="bold">DSA CERTIFIED</text>
+</svg>

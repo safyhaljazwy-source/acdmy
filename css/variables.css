@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Digital Skills Academy - Design Tokens & Variables
+   ========================================================================== */
+:root {
+  /* Core Palette: Dark Blue, Purple, Turquoise, White */
+  --bg-navy: #0b1530;
+  --bg-navy-light: #112046;
+  --bg-surface: #f4f7fb;
+  --bg-card: #ffffff;
+  --bg-muted: #eef2f8;
+
+  --brand-purple: #6c3ce9;
+  --brand-purple-dark: #5227c7;
+  --brand-purple-soft: #f1ecfe;
+
+  --brand-turquoise: #06b6d4;
+  --brand-turquoise-dark: #0891b2;
+  --brand-turquoise-soft: #e0f9fd;
+
+  /* Text & Borders */
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-light: #ffffff;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Semantic Status */
+  --success: #10b981;
+  --success-soft: #d1fae5;
+  --warning: #f59e0b;
+  --warning-soft: #fef3c7;
+  --danger: #ef4444;
+  --danger-soft: #fee2e2;
+  --info: #0284c7;
+  --info-soft: #e0f2fe;
+
+  /* Station Colors */
+  --station-word: #2b579a;
+  --station-word-soft: #e8f0fe;
+  --station-ppt: #d24726;
+  --station-ppt-soft: #fdeee9;
+  --station-excel: #217346;
+  --station-excel-soft: #e7f5ed;
+  --station-access: #a4373a;
+  --station-access-soft: #fbeaea;
+  --station-windows: #0078d4;
+  --station-windows-slate: #475569;
+  --station-windows-soft: #eaf4fd;
+
+  /* Shadows & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --shadow-sm: 0 2px 8px rgba(11, 21, 48, 0.06);
+  --shadow-md: 0 8px 24px rgba(11, 21, 48, 0.09);
+  --shadow-lg: 0 18px 42px rgba(11, 21, 48, 0.14);
+
+  /* Typography */
+  --font-ar: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-mono: 'Consolas', 'Courier New', monospace;
+
+  /* Layout */
+  --sidebar-width: 272px;
+  --topbar-height: 70px;
+  --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}

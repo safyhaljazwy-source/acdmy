@@ -1,0 +1,12 @@
+{
+  "name": "digital-skills-academy",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Digital Skills Academy (أكاديمية المهارات الرقمية) - Serverless API & Firebase Admin integration",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.1"
+  }
+}

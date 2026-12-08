@@ -1,0 +1,72 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        request.auth.token.admin == true ||
+        request.auth.token.role == 'admin' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        (
+          exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+          get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'
+        )
+      );
+    }
+
+    // Read-only admin registry (managed via Firebase Console or Admin SDK only)
+    match /admins/{userId} {
+      allow read: if isSignedIn() && request.auth.uid == userId;
+      allow write: if false;
+    }
+
+    // Academy curriculum, stations, quizzes, settings (read by signed-in users, write by admin only)
+    match /academy/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Public-to-students leaderboard summary (no emails, no quiz answers, no admin data)
+    match /leaderboard/{studentId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Users collection: students can only read their own doc and cannot tamper with role, status, or progress
+    match /users/{userId} {
+      allow read: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
+
+      allow create: if isAdmin() || (
+        isSignedIn() &&
+        request.auth.uid == userId &&
+        request.resource.data.role == 'student' &&
+        request.resource.data.status == 'active' &&
+        (
+          !('progress' in request.resource.data) ||
+          (
+            request.resource.data.progress.points == 0 &&
+            request.resource.data.progress.stars == 0 &&
+            request.resource.data.progress.passedStations.size() == 0 &&
+            request.resource.data.progress.completedLessons.size() == 0 &&
+            request.resource.data.progress.completedLabs.size() == 0 &&
+            request.resource.data.progress.certificate == null &&
+            request.resource.data.progress.finalExam == null
+          )
+        )
+      );
+
+      allow update: if isAdmin() || (
+        isSignedIn() &&
+        request.auth.uid == userId &&
+        request.resource.data.role == resource.data.role &&
+        request.resource.data.status == resource.data.status &&
+        request.resource.data.progress == resource.data.progress
+      );
+
+      allow delete: if isAdmin();
+    }
+  }
+}

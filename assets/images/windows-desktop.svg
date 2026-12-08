@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" fill="none">
+  <rect width="720" height="340" rx="16" fill="#0f172a"/>
+  <!-- Shortcut Cards -->
+  <rect x="28" y="28" width="204" height="84" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="44" y="42" width="54" height="26" rx="6" fill="#0284c7"/>
+  <text x="71" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">Ctrl</text>
+  <text x="108" y="59" text-anchor="middle" fill="#94a3b8" font-size="14">+</text>
+  <rect x="118" y="42" width="38" height="26" rx="6" fill="#0284c7"/>
+  <text x="137" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">C / V</text>
+  <text x="130" y="94" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI" font-size="12">نسخ ولصق فوري للملفات والنصوص</text>
+
+  <rect x="258" y="28" width="204" height="84" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="274" y="42" width="54" height="26" rx="6" fill="#6366f1"/>
+  <text x="301" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">Win</text>
+  <text x="338" y="59" text-anchor="middle" fill="#94a3b8" font-size="14">+</text>
+  <rect x="348" y="42" width="36" height="26" rx="6" fill="#6366f1"/>
+  <text x="366" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">E</text>
+  <text x="360" y="94" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI" font-size="12">فتح مستكشف الملفات File Explorer</text>
+
+  <rect x="488" y="28" width="204" height="84" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="504" y="42" width="54" height="26" rx="6" fill="#0d9488"/>
+  <text x="531" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">Win</text>
+  <text x="568" y="59" text-anchor="middle" fill="#94a3b8" font-size="14">+</text>
+  <rect x="578" y="42" width="36" height="26" rx="6" fill="#0d9488"/>
+  <text x="596" y="59" text-anchor="middle" fill="#ffffff" font-family="Consolas" font-size="12" font-weight="bold">D / L</text>
+  <text x="590" y="94" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI" font-size="12">إظهار سطح المكتب أو قفل الشاشة</text>
+
+  <!-- Bottom Row -->
+  <rect x="28" y="134" width="320" height="88" rx="12" fill="#1e293b" stroke="#475569"/>
+  <text x="188" y="166" text-anchor="middle" fill="#38bdf8" font-family="Consolas" font-size="15" font-weight="bold">Ctrl + Shift + Esc</text>
+  <text x="188" y="196" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI" font-size="12">فتح مدير المهام Task Manager مباشرة</text>
+
+  <rect x="372" y="134" width="320" height="88" rx="12" fill="#1e293b" stroke="#475569"/>
+  <text x="532" y="166" text-anchor="middle" fill="#a78bfa" font-family="Consolas" font-size="15" font-weight="bold">Alt + Tab  |  Win + R</text>
+  <text x="532" y="196" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI" font-size="12">التبديل بين النوافذ وفتح نافذة Run</text>
+
+  <!-- Taskbar visual -->
+  <rect x="28" y="254" width="664" height="52" rx="12" fill="#1e293b" stroke="#334155"/>
+  <rect x="44" y="266" width="28" height="28" rx="6" fill="#0078d4"/>
+  <rect x="88" y="268" width="160" height="24" rx="12" fill="#334155"/>
+  <text x="168" y="284" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI" font-size="11">Search Windows...</text>
+  <rect x="268" y="268" width="26" height="24" rx="4" fill="#eab308"/>
+  <rect x="304" y="268" width="26" height="24" rx="4" fill="#2b579a"/>
+  <rect x="340" y="268" width="26" height="24" rx="4" fill="#217346"/>
+  <text x="640" y="284" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI" font-size="11">AR | 20:25</text>
+</svg>
